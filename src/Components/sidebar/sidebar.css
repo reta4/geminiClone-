@@ -1,0 +1,78 @@
+.sidebar {
+  min-height: 100vh;
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: rgb(0, 16, 31);
+  place-items: left;
+  color: white;
+  /* border: 2px solid whitesmoke; */
+}
+
+.menu {
+  display: block;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.newchat {
+  margin-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  border-radius: 50px;
+  color: rgb(0, 131, 179);
+  cursor: pointer;
+}
+
+.recent {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  left: 7%;
+}
+
+.recent-title {
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+.recent-entrie {
+  display: flex;
+  align-items: start;
+  gap: 7px;
+  padding: 10px;
+  padding-right: 40px;
+  background-repeat: 50px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 50px;
+  color: rgb(0, 187, 255);
+}
+.bottom {
+  margin-bottom: 80px;
+}
+
+.recent-entries {
+  display: flex;
+  gap: 5px;
+  margin-top: 20px;
+  flex-direction: row;
+}
+
+.plus {
+  width: 2rem;
+  height: 2rem;
+}
+
+.plus:hover {
+  width: 3rem;
+  height: 3rem;
+  color: aqua;
+}
+
+.recent-icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: rgb(0, 213, 255);
+}
